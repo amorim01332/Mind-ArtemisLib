@@ -1,26 +1,34 @@
-🧠 MIND ARTEMISLIB
+# 🧠 MIND ARTEMISLIB  
 
-Um site moderno e intuitivo voltado para [aqui você coloca o objetivo principal do site, ex: "organização de ideias, portfólio criativo, automação de tarefas" etc.].
-O projeto foi desenvolvido com foco em design limpo, responsividade e experiência do usuário.
+[![Status](https://img.shields.io/badge/status-em%20desenvolvimento-blue)](#)  
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)  
+[![Made with](https://img.shields.io/badge/made%20with-HTML%20%7C%20CSS%20%7C%20JS-orange)](#)  
+[![Deploy](https://img.shields.io/badge/deploy-Vercel-black?logo=vercel)](https://SEU-LINK-VERCEL.vercel.app)  
 
-📌 Funcionalidades
+Um site moderno e intuitivo voltado para **criatividade, organização e interação digital**.  
+O projeto foi criado com foco em **design minimalista, responsividade e boa experiência de usuário**.  
 
-🌙 Modo escuro/claro para melhor conforto visual
+---
 
-📱 Layout responsivo que se adapta a qualquer dispositivo
+## ✨ Funcionalidades  
+- 🌙 **Dark/Light Mode** → alternância entre temas  
+- 📱 **Layout Responsivo** → funciona em desktop, tablet e celular  
+- 🎨 **Design Moderno** → gradientes, ícones e animações sutis  
+- ⚡ **Performance** → carregamento rápido e leve  
+- 🔗 Estrutura modular para expansão futura  
 
-🎨 Design moderno com gradientes e efeitos sutis
+---
 
-⚡ Performance otimizada para carregamento rápido
+## 🛠️ Tecnologias Utilizadas  
+- **HTML5**  
+- **CSS3 / TailwindCSS**  
+- **JavaScript (ES6+)**  
+- **[Adicione frameworks/libs extras caso use, ex: React, Node.js, etc.]**  
 
-🧩 Estrutura simples para fácil manutenção e expansão
+---
 
-🛠️ Tecnologias Utilizadas
+## 🚀 Como Rodar o Projeto  
 
-HTML5
-
-CSS3 / TailwindCSS
-
-JavaScript (ES6+)
-
-[adicione aqui outras libs ou frameworks se usar, ex: React, Vue, Node.js etc.]
+Clone este repositório:  
+```bash
+git clone https://github.com/SEU-USUARIO/MIND-ARTEMISLIB.git
