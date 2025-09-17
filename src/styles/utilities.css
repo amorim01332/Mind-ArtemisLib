@@ -1,0 +1,35 @@
+.space-y-2 > * + * {
+  margin-top: var(--spacing-sm);
+}
+
+.space-y-4 > * + * {
+  margin-top: var(--spacing-md);
+}
+
+.space-y-6 > * + * {
+  margin-top: var(--spacing-lg);
+}
+
+.space-y-8 > * + * {
+  margin-top: var(--spacing-xl);
+}
+
+.mb-8 {
+  margin-bottom: var(--spacing-xl);
+}
+
+.mt-2 {
+  margin-top: var(--spacing-sm);
+}
+
+.mt-6 {
+  margin-top: var(--spacing-lg);
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.hover\:underline:hover {
+  text-decoration: underline;
+}
