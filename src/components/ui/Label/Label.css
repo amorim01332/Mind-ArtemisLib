@@ -1,0 +1,85 @@
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--foreground);
+  cursor: pointer;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.label:hover {
+  color: var(--foreground);
+  opacity: 0.8;
+}
+
+.label:focus-within {
+  color: var(--ring);
+}
+
+.label-required::after {
+  content: ' *';
+  color: var(--destructive);
+  font-weight: 600;
+}
+
+.label-disabled {
+  color: var(--muted-foreground);
+  cursor: not-allowed;
+}
+
+.label-disabled:hover {
+  color: var(--muted-foreground);
+}
+
+.label-error {
+  color: var(--destructive);
+}
+
+.label-success {
+  color: var(--success);
+}
+
+.label-sm {
+  font-size: 0.75rem;
+}
+
+.label-lg {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.label-helper {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  font-weight: 400;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+.label-helper-error {
+  color: var(--destructive);
+}
+
+.label-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.label-group-horizontal {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.label:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.label {
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
