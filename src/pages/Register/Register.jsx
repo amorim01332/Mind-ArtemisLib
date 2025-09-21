@@ -66,14 +66,10 @@ export default function Register() {
       // Simulação de chamada à API
       await new Promise(resolve => setTimeout(resolve, 2000));
       console.log('Form submitted:', formData);
-      alert('Cadastro realizado com sucesso!');
       
-      // Reseta o formulário após o sucesso
-      setFormData({
-        username: '',
-        email: '',
-        password: ''
-      });
+      // Redireciona para a página de confirmação de email
+      window.location.href = `/email-confirmation?email=${encodeURIComponent(formData.email)}`;
+      
     } catch (error) {
       console.error('Registration error:', error);
       alert('Erro ao realizar cadastro. Tente novamente.');
